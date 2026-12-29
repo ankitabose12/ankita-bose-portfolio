@@ -48,7 +48,6 @@ const projects = [
   { t: "Spatial Analysis", to: "/spatial_analysis", d: "Land surface temperature & urban heat island mapping from Landsat 8/9 TIRS." },
   { t: "Network Analysis", to: "/network_analysis", d: "Service-area and closest-facility routing for emergency response coverage." },
   { t: "Hazard & Environment", to: "/hazard_environment", d: "Flood susceptibility using DEM hydrology and Sentinel-1 SAR inundation extraction." },
-  { t: "Web GIS", to: "/web_gis", d: "Interactive Leaflet dashboards publishing vector layers and time-series results." },
   { t: "Temporal Mapping", to: "/temporal_mapping", d: "Multi-temporal change detection and time-series mapping of land use, vegetation and urban growth from satellite archives." },
 ];
 function Index() {
